@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChocoDel | Chocojar Delight</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        /* Custom Styles for 3D Effect */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .preserve-3d {
+            transform-style: preserve-3d;
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+        }
+        .translate-z-10 {
+            transform: translateZ(30px);
+        }
+        .translate-z-20 {
+            transform: translateZ(60px);
+        }
+        .chocolate-bg {
+            background-color: #120703;
+            background-image: radial-gradient(circle at 50% 50%, #24110a 0%, #120703 100%);
+        }
+    </style>
+</head>
+<body class="chocolate-bg text-stone-100 font-sans selection:bg-amber-700 selection:text-white">
+
+    <nav class="fixed top-0 left-0 w-full z-50 bg-[#120703]/80 backdrop-blur-md border-b border-stone-800/50 px-6 py-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="#home" class="text-2xl font-black tracking-wider text-amber-400">Choco<span class="text-red-500">Del</span></a>
+            <div class="space-x-8 font-medium text-stone-300">
+                <a href="#home" class="hover:text-amber-400 transition-colors">Home</a>
+                <a href="#shop" class="hover:text-amber-400 transition-colors">Shop</a>
+                <a href="#contact" class="hover:text-amber-400 transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="min-h-screen pt-24 flex items-center justify-center px-6 overflow-hidden">
+        <div class="max-w-6xl w-full grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            
+            <div class="space-y-6">
+                <span class="inline-block bg-red-600 text-white text-xs font-bold tracking-widest uppercase px-3 py-1 rounded-full animate-pulse">
+                    Limited Edition
+                </span>
+                <h1 class="text-5xl lg:text-7xl font-extrabold tracking-tight leading-tight">
+                    Rich. Creamy. <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-200">Crunchy.</span>
+                </h1>
+                <p class="text-stone-400 text-lg max-w-md">
+                    Kitorang open order harinii! Coklat premium melimpah-limpah dengan ketukan premium crunchy joy in every spoon. Perfect snack buat peneman study malam-malam!
+                </p>
+                <div class="pt-4 flex flex-wrap gap-4">
+                    <a href="#shop" class="bg-gradient-to-r from-amber-500 to-amber-600 text-stone-950 font-bold px-8 py-4 rounded-xl shadow-lg shadow-amber-500/20 hover:brightness-110 transition-all transform hover:-translate-y-0.5">
+                        Order Now — RM10
+                    </a>
+                    <a href="https://chat.whatsapp.com/KGHHi4i4Lso7jClb3TdpxH" target="_blank" class="border border-stone-700 hover:border-stone-500 bg-stone-900/50 backdrop-blur px-6 py-4 rounded-xl font-medium transition-all flex items-center gap-2">
+                        Join WhatsApp Group
+                    </a>
+                </div>
+            </div>
+
+            <div class="flex justify-center items-center perspective-1000 py-12">
+                <div id="threeDCard" class="relative w-80 h-[420px] rounded-3xl bg-gradient-to-b from-stone-800/80 to-stone-900/90 p-6 border border-stone-700/50 shadow-2xl preserve-3d transition-transform duration-200 ease-out flex flex-col justify-between items-center text-center group cursor-pointer">
+                    
+                    <div class="absolute inset-0 bg-amber-500/10 rounded-3xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+                    
+                    <div class="translate-z-10 text-xs font-semibold tracking-widest text-amber-400 uppercase">
+                        Chocojar Delight
+                    </div>
+
+                    <div class="relative w-44 h-56 my-4 preserve-3d translate-z-20 drop-shadow-[0_20px_35px_rgba(0,0,0,0.7)] transform group-hover:scale-105 transition-transform duration-300 flex items-center justify-center">
+                        <img src="chocojar.jpeg" class="w-full h-auto max-h-full object-contain" alt="ChocoDel Jar">
+                    </div>
+
+                    <div class="translate-z-10 space-y-1">
+                        <h3 class="text-xl font-bold text-stone-100">Classic Chocolate</h3>
+                        <p class="text-amber-400 font-extrabold text-lg">RM 10.00</p>
+                        <p class="text-[11px] text-stone-400 italic">Coklat padu & super crunchy!</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <hr class="border-stone-900 my-12 max-w-6xl mx-auto">
+
+    <section id="shop" class="py-20 px-6 max-w-6xl mx-auto">
+        <div class="text-center space-y-4 mb-16">
+            <h2 class="text-3xl lg:text-4xl font-black tracking-tight">Menu Padu Kitorang</h2>
+            <p class="text-stone-400 max-w-md mx-auto">Cepat grab item limited edition korang sebelum sold out terus!</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 justify-center max-w-4xl mx-auto">
+            
+            <div class="bg-stone-900/40 border border-stone-800 p-6 rounded-2xl flex flex-col justify-between hover:border-stone-700 transition-all group">
+                <div>
+                    <div class="bg-stone-800/50 aspect-square rounded-xl mb-6 flex items-center justify-center border border-stone-700/30 overflow-hidden relative">
+                        <img src="chocojar.jpeg" class="w-full h-full object-contain p-4 transform group-hover:scale-105 transition-transform duration-300 drop-shadow-lg" alt="Classic Milk Chocolate">
+                        <span class="absolute top-4 right-4 z-10 bg-amber-500 text-stone-950 text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md shadow-md">
+                            Hot Item
+                        </span>
+                    </div>
+                    <h3 class="text-xl font-bold group-hover:text-amber-400 transition-colors">Classic Milk Chocolate</h3>
+                    <p class="text-sm text-stone-400 mt-2">Limpahan coklat berkualiti tinggi digabungkan bersama bubble rice rangup sempena exam season.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-stone-800/80 flex items-center justify-between">
+                    <span class="text-xl font-black text-amber-400">RM 10.00</span>
+                    <a href="https://wa.me/60195116542?text=Hai%20ChocoDel!%20Saya%20nak%20order%20Classic%20Milk%20Chocolate" target="_blank" class="bg-red-600 hover:bg-red-700 text-white font-bold text-xs px-4 py-2.5 rounded-lg transition-colors flex items-center gap-2">
+                        <span>Order via WhatsApp</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-4 h-4">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H8.25m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H12m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 0 1-2.555-.337A5.972 5.972 0 0 1 5.41 20.97a.598.598 0 0 1-.655-.705 5.26 5.26 0 0 0 .833-2.408C3.411 16.061 2 14.197 2 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25Z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-stone-900/40 border border-stone-800 p-6 rounded-2xl flex flex-col justify-between hover:border-stone-700 transition-all group">
+                <div>
+                    <div class="bg-stone-800/50 aspect-square rounded-xl mb-6 flex items-center justify-center border border-stone-700/30 overflow-hidden relative">
+                        <img src="whitechocojar.png" class="w-full h-full object-contain p-4 transform group-hover:scale-105 transition-transform duration-300 drop-shadow-lg" alt="Premium White Chocolate">
+                        <span class="absolute top-4 right-4 z-10 bg-emerald-600 text-white text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md shadow-md">
+                            New Flavor
+                        </span>
+                    </div>
+                    <h3 class="text-xl font-bold group-hover:text-amber-400 transition-colors">Premium White Chocolate</h3>
+                    <p class="text-sm text-stone-400 mt-2">Limpahan coklat putih premium berlemak manis susu digabungkan bersama bubble rice yang super crunchy.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-stone-800/80 flex items-center justify-between">
+                    <span class="text-xl font-black text-amber-400">RM 10.00</span>
+                    <a href="https://wa.me/60195116542?text=Hai%20ChocoDel!%20Saya%20nak%20order%20Premium%20White%20Chocolate" target="_blank" class="bg-red-600 hover:bg-red-700 text-white font-bold text-xs px-4 py-2.5 rounded-lg transition-colors flex items-center gap-2">
+                        <span>Order via WhatsApp</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-4 h-4">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H8.25m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H12m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 0 1-2.555-.337A5.972 5.972 0 0 1 5.41 20.97a.598.598 0 0 1-.655-.705 5.26 5.26 0 0 0 .833-2.408C3.411 16.061 2 14.197 2 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25Z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <hr class="border-stone-900 my-12 max-w-6xl mx-auto">
+
+    <section id="contact" class="py-20 px-6 max-w-4xl mx-auto">
+        <div class="bg-gradient-to-br from-stone-900 to-stone-950 border border-stone-800 rounded-3xl p-8 lg:p-12 shadow-xl grid grid-cols-1 md:grid-cols-2 gap-10">
+            
+            <div class="space-y-6">
+                <h2 class="text-3xl font-black tracking-tight">Kawasan Info & COD</h2>
+                <p class="text-stone-400 text-sm leading-relaxed">
+                    Tak payah pening pening fikir nak bayar kos delivery mahal. Kitorang hantar direct terus ke tangan korang area kampus.
+                </p>
+                
+                <div class="space-y-4">
+                    <div class="flex items-start gap-4">
+                        <div class="p-2 rounded-lg bg-amber-500/10 text-amber-400 mt-0.5">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-stone-200 text-sm">Lokasi COD Percuma</h4>
+                            <p class="text-xs text-stone-400">Seluruh kawasan INASIS & kampus UUM</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="p-2 rounded-lg bg-amber-500/10 text-amber-400 mt-0.5">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0 0 12 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75Z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-stone-200 text-sm">Self-Pickup Point</h4>
+                            <p class="text-xs text-stone-400">Kafeteria / Library (Bincang masa dalam WhatsApp)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-stone-950/60 border border-stone-800/80 p-6 rounded-2xl flex flex-col justify-between space-y-6">
+                <div class="space-y-2">
+                    <h3 class="text-lg font-bold text-stone-200">Ada Sebarang Pertanyaan?</h3>
+                    <p class="text-xs text-stone-400">Tekan link di bawah untuk direct chat vendor atau masuk group drop-off updates.</p>
+                </div>
+
+                <div class="space-y-3">
+                    <a href="https://wa.me/60195116542" target="_blank" class="w-full py-3 bg-emerald-600 hover:bg-emerald-700 transition-colors rounded-xl text-center font-bold text-sm flex items-center justify-center gap-2 text-white">
+                        Direct Chat (WhatsApp)
+                    </a>
+                    <a href="https://www.instagram.com/chocodelmyofficial" target="_blank" class="w-full py-3 bg-stone-900 border border-stone-800 hover:border-stone-700 transition-colors rounded-xl text-center font-bold text-sm flex items-center justify-center gap-2">
+                        Instagram @chocodelmyofficial
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="border-t border-stone-900 py-8 px-6 text-center text-xs text-stone-600">
+        <p>&copy; 2026 ChocoDel Malaysia. Crafted beautifully for premium dessert lovers.</p>
+    </footer>
+
+    <script>
+        const card = document.getElementById('threeDCard');
+        const container = card.parentElement;
+
+        container.addEventListener('mousemove', (e) => {
+            const rect = container.getBoundingClientRect();
+            const x = e.clientX - rect.left; 
+            const y = e.clientY - rect.top; 
+            
+            const xc = rect.width / 2;
+            const yc = rect.height / 2;
+            const angleX = (yc - y) / 10; 
+            const angleY = (x - xc) / 10; 
+            
+            card.style.transform = `rotateX(${angleX}deg) rotateY(${angleY}deg)`;
+        });
+
+        container.addEventListener('mouseleave', () => {
+            card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+        });
+    </script>
+</body>
+</html>
